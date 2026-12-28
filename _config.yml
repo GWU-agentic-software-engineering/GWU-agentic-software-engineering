@@ -1,0 +1,26 @@
+title: "Agentic Software Engineering"
+description: "CSCI 4907/6231, Spring 2027, George Washington University"
+logo: "/assets/images/logo.png"
+url: "https://GWU-agentic-software-engineering.github.io"
+baseurl: "/f2026"
+# --------------------------------------------------------------------
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+
+nav_external_links:
+  - title: "Blackboard"
+    url: https://blackboard.gwu.edu
+
+
+footer_content: "Courtney Miller, George Washington University. Adapted from Carnegie Mellon University's 17-214/514 Agentic Software Development developed by Claire Le Goues and Hammad Ahmad"
+
+exclude:
+  - README.md
